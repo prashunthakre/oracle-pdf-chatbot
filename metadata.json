@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of PDF Voice Oracle",
+  "description": "An intelligent voice assistant that allows users to have real-time conversations about uploaded PDF documents using Gemini 2.5 Flash Native Audio.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
